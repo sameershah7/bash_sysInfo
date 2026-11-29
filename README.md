@@ -46,13 +46,13 @@ The System Information Reporter is a command-line utility written in Bash. It co
 Clone the repository:
 
 ```bash
-git clone https://github.com/sameershah7/bash_sysInfo
+git clone https://github.com/sameershah7/bash_sysInfo.git
 ```
 
 Navigate into the project directory:
 
 ```bash
-cd 01-system-info
+cd bash_sysInfo
 ```
 
 ## Usage
@@ -88,17 +88,15 @@ Through this project, I'm practicing:
 
 ## Future Improvements
 
-- Add CPU information
-- Add memory usage statistics
-- Add disk usage information
-- Organize code using Bash functions
-- Add input validation and error handling
-- Generate a complete system information report
+- Improve error handling when system commands fail
+- Add validation for missing system utilities
+- Allow users to save the report to a text file
+- Add command-line options to customize the report
+- Improve report formatting
 
 ## Author
 
 A personal learning project created as part of my journey toward becoming proficient in Linux and Bash scripting.
 
 ---
-
-**Project Status:** In Progress 🚧
+**Project Status:** Initial Version Completed
