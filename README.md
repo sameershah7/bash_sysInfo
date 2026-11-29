@@ -14,6 +14,11 @@ The System Information Reporter is a command-line utility written in Bash. It co
 - Display system hostname
 - Display Linux kernel version
 - Display system uptime
+- Display CPU information
+- Display memory usage
+- Display disk usage
+- Organized terminal output with header and footer
+- Modular code using Bash functions
 
 ## Technologies Used
 
