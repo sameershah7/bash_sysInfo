@@ -8,6 +8,8 @@ This project is part of my Bash scripting learning journey. I'm building practic
 
 The System Information Reporter is a command-line utility written in Bash. It collects useful information about the current Linux system and displays it in a readable terminal report.
 
+The script also includes defensive error handling to detect missing commands, failed command execution, and unavailable system information.
+
 ## Features
 
 - Display current username
@@ -19,6 +21,10 @@ The System Information Reporter is a command-line utility written in Bash. It co
 - Display disk usage
 - Organized terminal output with header and footer
 - Modular code using Bash functions
+- Validate required system commands
+- Handle command execution failures
+- Detect unavailable system information
+- Report overall execution success or failure
 
 ## Technologies Used
 
@@ -30,7 +36,7 @@ The System Information Reporter is a command-line utility written in Bash. It co
 ## Project Structure
 
 ```text
-01-system-info/
+bash_sysInfo/
 ├── system-info.sh
 └── README.md
 ```
@@ -39,7 +45,13 @@ The System Information Reporter is a command-line utility written in Bash. It co
 
 - Linux operating system
 - Bash shell
-- Standard Linux command-line utilities
+- `whoami`
+- `uname`
+- `uptime`
+- `lscpu`
+- `free`
+- `df`
+- `awk`
 
 ## Installation
 
@@ -80,23 +92,29 @@ Then execute it:
 Through this project, I'm practicing:
 
 - Bash scripting fundamentals
-- Variables
+- Variables and local variables
 - Command substitution
+- Bash functions
+- Conditional statements
+- Command existence validation
+- Exit statuses and return codes
+- Standard output and standard error
+- Defensive error handling
 - Linux system commands
 - Terminal output formatting
 - Basic script organization
 
 ## Future Improvements
 
-- Improve error handling when system commands fail
-- Add validation for missing system utilities
 - Allow users to save the report to a text file
 - Add command-line options to customize the report
 - Improve report formatting
+- Add support for displaying additional system information
 
 ## Author
 
 A personal learning project created as part of my journey toward becoming proficient in Linux and Bash scripting.
 
 ---
-**Project Status:** Initial Version Completed
+
+**Project Status:** Version 1.0 Completed
